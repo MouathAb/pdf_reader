@@ -1,0 +1,46 @@
+========================================
+PDF READER - WINDOWS PACKAGE
+========================================
+
+Package: pdf_reader_windows.zip
+Size: ~5.2 MB
+Date: December 18, 2025
+
+CONTENTS
+========
+✓ Application source code
+✓ Windows setup scripts (setup.bat, run.bat)
+✓ Requirements file
+✓ AI model setup script
+✓ Documentation (README.md, WINDOWS_SETUP.txt)
+
+NOT INCLUDED (Will be created during setup)
+============================================
+✗ Virtual environment (.venv) - Created by setup.bat
+✗ AI models - Downloaded during setup (~600MB-2GB)
+✗ Python packages - Installed during setup (~500MB)
+
+SETUP PROCESS
+=============
+1. Extract zip file
+2. Run setup.bat → Creates .venv + installs dependencies + downloads model
+3. Run run.bat → Starts application
+
+TOTAL SPACE NEEDED
+==================
+- Extracted package: ~15 MB
+- Virtual environment: ~500 MB
+- AI model (your choice): 600MB - 2GB
+- Total: ~1.5 GB - 3 GB
+
+ENVIRONMENT
+===========
+Virtual environment name: .venv
+Location: pdf_reader/.venv/
+Type: Python venv
+Includes: All Python dependencies + llama-cpp-python
+
+The .venv folder is NOT in the package and will be 
+created fresh on each installation.
+
+========================================

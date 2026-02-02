@@ -1,0 +1,90 @@
+# PDF Organizer Configuration
+
+app:
+  name: "منظم ملفات PDF"  # PDF Organizer in Arabic
+  version: "1.0.0"
+  language: "ar"  # Arabic
+  theme: "light"
+
+database:
+  path: "data/database.db"
+  backup_enabled: true
+  backup_interval_days: 7
+
+indexing:
+  parallel_workers: 4
+  batch_size: 100
+  max_text_length: 1000000  # 1MB text per PDF
+  thumbnail_size: [200, 280]
+  supported_formats: [".pdf"]
+
+classification:
+  method: "hybrid"  # tfidf, embeddings, or hybrid
+  min_confidence: 0.5
+  use_embeddings: false  # Set to true to enable semantic classification
+  embedding_model: "sentence-transformers/paraphrase-multilingual-mpnet-base-v2"
+  
+subjects:
+  - name: "دين"  # Religion
+    keywords: ["قرآن", "حديث", "فقه", "سيرة", "عقيدة", "تفسير"]
+  
+  - name: "علوم"  # Science
+    keywords: ["علم", "تجربة", "نظرية", "بحث", "دراسة", "علمي"]
+  
+  - name: "تاريخ"  # History
+    keywords: ["تاريخ", "عصر", "حضارة", "معركة", "حرب", "أمة"]
+  
+  - name: "أدب"  # Literature
+    keywords: ["شعر", "رواية", "قصة", "أدب", "نثر", "ديوان"]
+  
+  - name: "تقنية"  # Technology
+    keywords: ["برمجة", "حاسوب", "تقنية", "ذكاء", "شبكة", "إنترنت"]
+  
+  - name: "طب"  # Medicine
+    keywords: ["طب", "صحة", "علاج", "مرض", "دواء", "طبيب"]
+  
+  - name: "اقتصاد"  # Economics
+    keywords: ["اقتصاد", "مال", "تجارة", "سوق", "استثمار", "بنك"]
+  
+  - name: "فن"  # Art
+    keywords: ["فن", "رسم", "موسيقى", "تصوير", "نحت", "خط"]
+  
+  - name: "رياضة"  # Sports
+    keywords: ["رياضة", "كرة", "لاعب", "مباراة", "بطولة", "فريق"]
+  
+  - name: "متنوع"  # Miscellaneous
+    keywords: []
+
+search:
+  results_per_page: 20
+  max_snippet_length: 200
+  highlight_enabled: true
+  
+ranking:
+  relevance_weight: 0.5
+  frequency_weight: 0.3
+  recency_weight: 0.2
+
+statistics:
+  track_opens: true
+  track_read_time: true
+  track_searches: true
+  session_timeout_minutes: 30
+
+ui:
+  window_width: 1400
+  window_height: 900
+  font_family: "Arial"
+  font_size: 12
+  rtl: true
+  
+cache:
+  thumbnails_path: "data/cache/thumbnails"
+  models_path: "data/cache/models"
+  max_cache_size_mb: 500
+
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "data/logs/app.log"
+  max_size_mb: 10
+  backup_count: 5

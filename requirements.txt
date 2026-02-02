@@ -1,0 +1,39 @@
+# Core dependencies
+PyQt6>=6.5.0
+PyQt6-Charts>=6.5.0
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Document processing (ODT, DOC, DOCX)
+python-docx>=1.0.0
+odfpy>=1.4.1
+pypandoc>=1.11
+
+# Machine Learning
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.2
+numpy>=1.24.0
+
+# Local LLM (Optional - for AI summaries)
+llama-cpp-python>=0.2.0
+
+# Arabic NLP
+camel-tools>=1.5.0
+pyarabic>=0.6.15
+
+# Database
+sqlalchemy>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pyyaml>=6.0
+tqdm>=4.65.0
+
+# Packaging (for PyInstaller)
+pyinstaller>=5.13.0
+
+# Development dependencies
+pytest>=7.4.0
+pytest-qt>=4.2.0
+black>=23.7.0

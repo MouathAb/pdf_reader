@@ -1,0 +1,99 @@
+====================================
+PDF Reader - Windows Setup Guide
+====================================
+
+QUICK START (Arabic UI - واجهة عربية)
+=====================================
+
+1. Run "setup.bat"
+   - Double-click setup.bat
+   - This will:
+     * Create virtual environment (.venv)
+     * Install all dependencies
+     * Download AI model (choose option 2 for Arabic)
+   - Wait 10-20 minutes for completion
+
+2. Run "run.bat"
+   - Double-click run.bat
+   - Application will start
+
+REQUIREMENTS
+============
+- Windows 10 or 11
+- Python 3.11 or higher
+- Internet connection (for first-time setup only)
+- 2GB free disk space (for AI model)
+
+FEATURES
+========
+✓ PDF Organization & Management
+✓ Full-text search in Arabic & English
+✓ AI-powered summaries (offline)
+✓ Auto-classification by subject
+✓ Favorites & Recent files
+✓ Built-in PDF viewer
+✓ Statistics & Analytics
+
+AI MODELS
+=========
+During setup, you can choose from 3 models:
+
+1. TinyLlama (637MB) - Fast
+2. Llama-3.2-1B (770MB) - Recommended for Arabic ⭐
+3. Llama-3.2-3B (1.9GB) - Best quality
+
+You can change models later from the app.
+
+TROUBLESHOOTING
+===============
+
+Problem: Python not found
+Solution: Install Python 3.11+ from python.org
+          Make sure "Add to PATH" is checked
+
+Problem: Setup fails
+Solution: Run setup.bat as Administrator
+          Check internet connection
+
+Problem: AI model download fails
+Solution: Run: python setup_ai_models.py
+          Manually select model again
+
+Problem: Application won't start
+Solution: Check .venv folder exists
+          Rerun setup.bat
+
+USAGE TIPS
+==========
+- First time: Click "إضافة ملفات PDF" to add PDFs
+- Search: Use the search bar (supports Arabic)
+- AI Summary: Open any PDF and see the AI panel on right
+- Change Model: Click "⚙️ اختيار النموذج" in AI panel
+- Organize: Use subjects/favorites to organize files
+
+FOLDER STRUCTURE
+================
+After setup, you'll have:
+
+pdf_reader/
+├── .venv/              (Virtual environment - auto-created)
+├── src/                (Source code)
+├── setup.bat           (Setup script)
+├── run.bat             (Run script)
+├── requirements.txt    (Dependencies)
+└── README.md           (Documentation)
+
+NOTES
+=====
+- All data stored locally: C:\Users\<you>\.pdf_reader\
+- No internet needed after setup
+- AI models run locally - your data stays private
+- Models stored in: C:\Users\<you>\.pdf_reader\models\
+
+SUPPORT
+=======
+For issues or questions, check README.md for details.
+
+====================================
+Enjoy using PDF Reader! 📚
+====================================
